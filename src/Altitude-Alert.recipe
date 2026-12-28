@@ -1,0 +1,8 @@
+block ALTITUDE-ALERT
+lines TopSky.dll TopSkySettingsLocal.txt
+MSAW=1
+MSAW_PredictionTime=60
+MSAW_VFR=0
+MSAW_Filter=1
+MSAW_AppInhibit=1
+end
