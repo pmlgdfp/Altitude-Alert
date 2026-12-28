@@ -2,13 +2,15 @@
 
 A warning when an aircraft is too low.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Altitude-Alert-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Altitude-Alert/releases/latest) · [Manual in PDF](manual/Altitude-Alert-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Altitude-Alert/total?label=downloads)
 
 ![Altitude Alert](images/altitude-alert.png)
 
 ## Install and use, in short
 
-1. Download [`Altitude-Alert-Quick.exe`](download/Altitude-Alert-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Altitude-Alert-Quick.exe`](https://github.com/pmlgdfp/Altitude-Alert/releases/latest/download/Altitude-Alert-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope.
 3. There is nothing to switch on: the warning appears by itself when an IFR flight is too low.
 
@@ -33,14 +35,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Altitude-Alert/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Altitude-Alert-Quick.exe`](download/Altitude-Alert-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Altitude-Alert-Setup.exe`](download/Altitude-Alert-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Altitude-Alert.zip`](download/Altitude-Alert.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`TopSkySettingsLocal-lines.txt`](download/TopSkySettingsLocal-lines.txt?raw=true) | The lines that switch the warning on. |
+| [`Altitude-Alert-Quick.exe`](https://github.com/pmlgdfp/Altitude-Alert/releases/latest/download/Altitude-Alert-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Altitude-Alert-Setup.exe`](https://github.com/pmlgdfp/Altitude-Alert/releases/latest/download/Altitude-Alert-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Altitude-Alert.zip`](https://github.com/pmlgdfp/Altitude-Alert/releases/latest/download/Altitude-Alert.zip) | Everything in a folder, with this manual and the licences. |
+| [`TopSkySettingsLocal-lines.txt`](https://github.com/pmlgdfp/Altitude-Alert/releases/latest/download/TopSkySettingsLocal-lines.txt) | The lines that switch the warning on. |
 
 ### The quick way
 
